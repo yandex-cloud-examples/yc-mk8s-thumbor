@@ -227,7 +227,7 @@ resource "yandex_storage_bucket_grant" "image-bucket-grant" {
   access_key = yandex_iam_service_account_static_access_key.sa-static-key.access_key
   secret_key = yandex_iam_service_account_static_access_key.sa-static-key.secret_key
   grant {
-    id          = yandex_iam_service_account.k8s-sa.id
+    id          = yandex_iam_service_account.thumbor-sa.id
     type        = "CanonicalUser"
     permissions = ["READ"]
   }
